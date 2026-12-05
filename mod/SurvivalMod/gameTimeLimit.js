@@ -29,7 +29,7 @@ function gameTimeLimit_eventStartLevel()
 
 	if (gameTimeLimit > 0)
 	{
-		queue("gameTimeLimit_end", gameTimeLimit);
+		queue("gameTimeLimit_end", gameTimeLimit - 5 * 1000);
 	}
 }
 
@@ -80,7 +80,7 @@ function gameTimeLimit_warning1()
 
 function gameTimeLimit_end()
 {
-	for (const droid of enumDroid(ENEMY, DROID_ANY))
+	for (const droid of enumDroid(ENEMY))
 	{
 		removeObject(droid, true);
 	}
