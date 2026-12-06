@@ -29,7 +29,7 @@ function gameTimeLimit_eventStartLevel()
 
 	if (gameTimeLimit > 0)
 	{
-		queue("gameTimeLimit_end", gameTimeLimit - 5 * 1000);
+		queue("gameTimeLimit_end", gameTimeLimit - 3 * 1000);
 	}
 }
 
