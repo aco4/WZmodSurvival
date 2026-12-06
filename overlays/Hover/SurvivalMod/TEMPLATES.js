@@ -23,7 +23,7 @@ const TEMPLATES = [
 	{ turrets: ["MG1-VTOL"], body: "Body4ABT", propulsion: "V-Tol" },
 	{ turrets: ["Cannon375mmMk1"], body: "Body6SUPP", propulsion: "hover01" },
 	{ turrets: ["Cannon375mmMk1"], body: "Body11ABT", propulsion: "hover01" },
-	{ turrets: ["Cannon1-VTOL"], body: "Body4ABT", propulsion: "V-Tol" },
+	{ turrets: ["MG1-VTOL"], body: "Body4ABT", propulsion: "V-Tol" },
 	{ turrets: ["RailGun1Mk1"], body: "Body6SUPP", propulsion: "hover01" },
 	{ turrets: ["RailGun1Mk1"], body: "Body6SUPP", propulsion: "hover01" },
 	{ turrets: ["Rocket-VTOL-BB"], body: "Body6SUPP", propulsion: "V-Tol" },
