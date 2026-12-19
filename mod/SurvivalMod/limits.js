@@ -22,7 +22,8 @@ function limits_eventStartLevel()
 
 const limits_research = (() =>
 {
-	switch (maxPlayers - 1) // -1 for ENEMY
+	const teamSize = playerData.filter(p => p.isAI || p.isHuman).length - 1; // -1 for ENEMY
+	switch (teamSize)
 	{
 		case 1: return 5; // 5 total
 		case 2: return 5; // 10 total
